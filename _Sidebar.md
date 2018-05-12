@@ -1,12 +1,9 @@
-[[Home]]
-***
-[[Documentation]]<BR>
-[[Publications]]<BR>
-[[Mailing Lists]]<BR>
-[[Frequently Asked Questions]]
-***
-[[Download]]<BR>
-[[Source Repository|Repository]]<BR>
-[Patch Review](http://gem5-review.googlesource.com/)<BR>
-***
-[[Development]]<BR>
+* [[Home]]
+* [[Documentation]]
+* [[Publications]]
+* [[Mailing Lists]]
+* [[Frequently Asked Questions]]
+* [[Download]]
+* [[Source Repository|Repository]]
+* [Patch Review](http://gem5-review.googlesource.com/)
+* [[Development]]
