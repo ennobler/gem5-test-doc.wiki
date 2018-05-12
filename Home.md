@@ -1,21 +1,6 @@
-<table>
-<tbody>
-<tr class="odd">
-<td><table>
-<tbody>
-<tr class="odd">
-<td><div style="font-size:202%;border:none;margin: 0;padding:.3em;text-align:center;color:#000">
-<p>The gem5 Simulator</p>
-</div>
-<div style="font-size:140%;border:none;margin: 0;padding:.3em;text-align:center;color:#000">
-<p>A modular platform for computer-system architecture research</p>
-</div></td>
-</tr>
-</tbody>
-</table></td>
-</tr>
-</tbody>
-</table>
+# The gem5 Simulator
+**A modular platform for computer-system architecture research**
+
 
 ### About
 
