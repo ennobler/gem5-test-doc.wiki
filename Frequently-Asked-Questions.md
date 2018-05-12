@@ -61,13 +61,11 @@ format.
     partition table and the partition. The partition table occupies the
     first 32256 bytes of the image.
 
-{{\#ev:youtube|OXH1oxQbuHA|400|center|A youtube video of adding a file
-to an .img file on Ubuntu 12.04 64bit. Video resolution can be set to
-1080}}
+[![A youtube video of adding a file
+to an .img file on Ubuntu 12.04 64bit](http://img.youtube.com/vi/OXH1oxQbuHA/0.jpg)](http://www.youtube.com/watch?v=OXH1oxQbuHA "A youtube video of adding a file to an .img file on Ubuntu 12.04 64bit")
 
-{{\#ev:youtube|Oh3NK12fnbg|400|center|A youtube video of installing
-programs within an .img file using qemu on Ubuntu 12.04 64bit. Video
-resolution can be set to 1080}}
+[![A youtube video of installing
+programs within an .img file using qemu on Ubuntu 12.04 64bit](http://img.youtube.com/vi/Oh3NK12fnbg/0.jpg)](http://www.youtube.com/watch?v=Oh3NK12fnbg "A youtube video of installing programs within an .img file using qemu on Ubuntu 12.04 64bit")
 
 Note: The 2nd video uses an Ubuntu Natty image. Since Natty is now quite
 old, you will need to update your /etc/apt/sources.list file, on the
