@@ -3,7 +3,7 @@
 ###### [[Documentation]]
 ###### [[Publications]]
 ###### [[Mailing Lists]]
-###### [[Frequently Asked Questions]]
+###### [[FAQ|Frequently Asked Questions]]
 ***
 ###### [[Download]]
 ###### [[Source Repository|Repository]]
