@@ -1,0 +1,1 @@
+1.  REDIRECT [ARM Kernel](ARM_Kernel "wikilink")

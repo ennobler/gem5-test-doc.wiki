@@ -1,0 +1,1 @@
+Section moved to: <http://gem5.org/Checkpoints#Sampling>

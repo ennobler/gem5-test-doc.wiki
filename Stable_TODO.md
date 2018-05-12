@@ -1,0 +1,5 @@
+  - Statistics Cleanup
+  - gcc 4.3
+      - Nate
+  - O3 Perlbmk
+  - O3 SMT failure

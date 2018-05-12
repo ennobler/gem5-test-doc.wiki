@@ -1,0 +1,1 @@
+1.  REDIRECT [Garnet standalone](Garnet_standalone "wikilink")
