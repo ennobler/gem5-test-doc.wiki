@@ -20,8 +20,7 @@ Steps for getting a copy of the source code:
 
 <!-- end list -->
 
-  - Clone the development repository `git clone
-    `<https://gem5.googlesource.com/public/gem5>.
+  - Clone the development repository `git clone https://gem5.googlesource.com/public/gem5`.
 
 <!-- end list -->
 
